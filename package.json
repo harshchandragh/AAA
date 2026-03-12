@@ -1,0 +1,9 @@
+{
+  "name": "ai-sprint-advisor",
+  "version": "4.0.0",
+  "dependencies": {
+    "@forge/api": "^2.0.0",
+    "@forge/react": "^11.13.0",
+    "@forge/resolver": "^1.0.0"
+  }
+}
